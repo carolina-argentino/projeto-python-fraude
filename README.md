@@ -65,23 +65,25 @@ Comparação de cada variável entre compras legítimas e fraudes.
 
 ## Principais descobertas
 
-**1. Quem não entrega nenhum documento frauda muito mais:** 16% de fraude, contra 4% de quem entrega.
+**1. As fraudes custam um pouco mais**, com mediana de R$ 26 contra R$ 20, mas com bastante sobreposição.
 
-![Taxa de fraude por entrega de documento](imagens/taxa_fraude_documento.png)
+![Valor da compra por classe](imagens/valores_compras.png)
 
-**2. O Brasil tem a maior taxa de fraude:** 5,5%, contra 3,7% da Argentina e 2,5% dos outros países.
+**2. A madrugada concentra as fraudes:** em vários dias, a taxa passa de 15% nesse horário.
+
+![Taxa de fraude por dia e hora](imagens/fraudes_por_hora_dia.png)
+
+**3. Quem não entrega os documentos frauda mais:** diferença de 20p.p na taxa de entrega dos documentos 1 e 2.
+
+![Taxa de entrega de documento por classe](imagens/taxa_entrega_documentos.png)
+
+**4. O Brasil tem a maior taxa de fraude:** 5,5%, contra 3,7% da Argentina e 2,5% dos outros países.
 
 ![Taxa de fraude por país](imagens/taxa_fraude_pais.png)
 
-**3. A madrugada concentra as fraudes:** em vários dias, a taxa passa de 15% nesse horário.
-
-![Taxa de fraude por dia e hora](imagens/fraude_dia_hora.png)
-
-**4. As fraudes custam um pouco mais**, com mediana de R$ 26 contra R$ 20, mas com bastante sobreposição.
-
-![Valor da compra por classe](imagens/valor_por_classe.png)
-
 **5. Nenhum score sozinho explica a fraude:** a maior correlação, a do score do modelo atual, é de apenas 0,17. A fraude aparece na combinação de vários sinais.
+
+![Correlação entre os scores de fraude](imagens/correlacao_scores.png)
 
 ## Como executar
 
