@@ -10,7 +10,6 @@ Este projeto investiga os dados das compras para responder: **o que muda entre c
 
 ## Dados
 
-- [Origem dos dados]
 - 150.000 compras, depois da remoção de 250 linhas duplicadas
 - 5% das compras são fraude (base desbalanceada)
 
@@ -18,21 +17,21 @@ Depois da limpeza, os dados foram separados em duas bases, ligadas pela coluna `
 
 | Base | Conteúdo |
 |---|---|
-| `dados_compra.csv` | data, hora, dia da semana, valor, país, produto, documentos entregues e a marcação de fraude |
-| `fraude_scores.csv` | os 10 scores de fraude, o score do modelo atual e a marcação de fraude |
+| `dados_compras.csv` | data, hora, dia da semana, valor, país, produto, documentos entregues e a marcação de fraude |
+| `fraudes_scores.csv` | os 10 scores de fraude, o score do modelo atual e a marcação de fraude |
 
 ## Estrutura do projeto
 
 ```text
 ├── data/
-│   ├── raw/                  # dados originais
-│   └── processed/            # dados unificados, limpos e separados
-├── imagens/                  # gráficos usados neste README
+│   ├── 1.raw/                  # dados originais
+│   └── 2.processed/            # dados unificados, limpos e separados
+├── imagens/                    # gráficos usados neste README
 ├── notebooks/
-│   ├── 01_carregamento.ipynb
-│   ├── 02_limpeza.ipynb
-│   ├── 03_analise_univariada.ipynb
-│   ├── 04_analise_bivariada.ipynb
+│   ├── 1-carregamento-dados.ipynb
+│   ├── 2-limpeza-dados.ipynb
+│   ├── 3-analise-univariada.ipynb
+│   ├── 4-analise-bivariada.ipynb
 ├── pyproject.toml
 └── uv.lock
 ```
@@ -41,7 +40,7 @@ Depois da limpeza, os dados foram separados em duas bases, ligadas pela coluna `
 
 ### 1. Carregamento
 
-[Descrever como os arquivos originais foram carregados e unificados em uma única base.]
+Unificação das bases  `compras_marco.xlsx`,  `compras_abril.csv` e  `documentos.json` em uma única tabela: `df_completo.csv`, através de concatenação das duas primeiras e merge com a última pelo id da compra.
 
 ### 2. Limpeza e preparação
 
@@ -107,4 +106,4 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly e uv.
 
 ## Autor
 
-[Seu nome] · [LinkedIn] · [GitHub]
+Carolina Argentino · [LindedIn](www.linkedin.com/in/carolina-argentino) · [GitHub]([www.linkedin.com/in/carolina-argentino](https://github.com/carolina-argentino?tab=repositories))
